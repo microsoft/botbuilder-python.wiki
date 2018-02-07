@@ -2,7 +2,6 @@
 
 ## Bot Builder JS
 - [Home](Home)
-- [Getting Started](Home#getting-started)
 
 ### Bot Building Basics
 - [Overview](Overview)
