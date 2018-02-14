@@ -8,7 +8,7 @@ The v4 SDK consists of a series of [libraries](https://github.com/Microsoft/botb
 
 ### Create a Echo bot
 
-- Install [Flask](flask.pocoo.org/)
+- Install [Flask](http://flask.pocoo.org/)
 - Install the [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator)
 
 Create main.py file, and import the following modules:
