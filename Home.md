@@ -4,14 +4,14 @@ Production bots should continue to be developed using the [v3 SDK](https://githu
 
 ## Getting Started
 
-The v4 SDK consists of a series of [libraries](https://github.com/Microsoft/botbuilder-python/tree/master/libraries). To build them locally, see [Building the SDK](Building-the-SDK).
-
-### Create a Echo bot
+The v4 SDK consists of a series of [libraries](https://github.com/Microsoft/botbuilder-python/tree/master/libraries). To build them locally, see [Building the SDK](building-the-SDK).
 
 - Install [Flask](http://flask.pocoo.org/)
 - Install the [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator)
 
-Create main.py file, and import the following modules:
+
+### Create EchoBot
+In the main.py file, import the following modules:
 
 ```python
 import json
@@ -20,7 +20,7 @@ from microsoft.botframework.connector import ConnectorClient
 from microsoft.botframework.connector.auth import MicrosoftTokenAuthentication
 
 ```
-Next, add the following codeto create the bot using the ConnectorClient:
+Next, add the following code to create the bot using the ConnectorClient:
 
 ```python
 APP_ID = ''
@@ -63,9 +63,7 @@ def messages():
         return Response("{}", status=202, mimetype='application/json')
 
 ```
-Save main.py. 
-
-To run the sample on Windows, enter the following into your command line:
+Save main.py. To run the sample on Windows, enter the following into your command line:
 ```
 set FLASK_APP=main.py
 flask run
