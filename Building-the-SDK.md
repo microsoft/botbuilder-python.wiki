@@ -1,6 +1,6 @@
-In order to build the SDK, ensure that you have [Git](https://git-scm.com/downloads) and [Visual Studio Code](https://www.visualstudio.com/) installed.
-
-- Install [pip](https://pip.pypa.io/en/stable/installing/)
+To build the SDK:
+- Install [Git](https://git-scm.com/downloads)
+- Install [Python 3.6.4](https://www.python.org/downloads/)
 
 Clone a copy of the repo:
 ```bash
@@ -17,8 +17,5 @@ Run the following commands in order:
 
 `C:\botbuilder-python\libraries\botbuilder-schema> python setup.py install`
 
-`C:\>pip install microsoft-botframework-connector`
-
-`C:\>pip install microsoft-botbuilder-schema`
  
 
