@@ -1,7 +1,6 @@
 In order to build the SDK, ensure that you have [Git](https://git-scm.com/downloads) and [Visual Studio Code](https://www.visualstudio.com/) installed.
 
 - Install [pip](https://pip.pypa.io/en/stable/installing/)
-- Install [Flask](flask.pocoo.org/)
 
 Clone a copy of the repo:
 ```bash
