@@ -11,7 +11,7 @@ Change to the SDK's directory:
 cd botbuilder-python
 ```
 
-Run the following commands in order:
+Run the following commands:
 
 `C:\botbuilder-python\libraries\botframework-connector>python setup.py install`
 
