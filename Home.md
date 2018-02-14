@@ -7,7 +7,7 @@ Production bots should continue to be developed using the [v3 SDK](https://githu
 The v4 SDK consists of a series of [libraries](https://github.com/Microsoft/botbuilder-python/tree/master/libraries). To build them locally, see [Building the SDK](building-the-SDK).
 
 - Install [Flask](http://flask.pocoo.org/)
-- Install the [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator)
+- Install [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator)
 
 
 ### Create EchoBot
@@ -71,4 +71,4 @@ flask run
 ```
 
 - Start the Bot Framework Emulator, connect to your bot by using `http://127.0.0.1/api/messages`. 
-- Type **Hello** in the emulator, and the bot will echo back **You said "Hello"** to your message.
+- Type **Hello** in the emulator, and the bot will echo back **You said "Hello"**.
