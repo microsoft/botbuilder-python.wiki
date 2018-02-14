@@ -15,6 +15,7 @@ In the main.py file, import the following modules:
 
 ```python
 import json
+from flask import Flask, request, Response
 from microsoft.botbuilder.schema import *
 from microsoft.botframework.connector import ConnectorClient
 from microsoft.botframework.connector.auth import MicrosoftTokenAuthentication
@@ -72,4 +73,4 @@ Note the localhost port number. You will need this information to interact with 
 
 To interact with your bot:
 - Start the emulator, connect to your bot by using the localhost port number from the previous step. 
-- Type "hello" in the emulator, and the bot will echo back "You said hello" to your message.
+- Type "hello" in the emulator, and the bot will echo back "You said "hello"" to your message.
