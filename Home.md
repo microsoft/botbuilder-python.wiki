@@ -64,13 +64,11 @@ def messages():
         return Response("{}", status=202, mimetype='application/json')
 
 ```
-Save main.py. To run the sample on Windows, enter the following into your command line:
+Save main.py. To run the sample on Windows, enter the following into your command line window:
 ```
 set FLASK_APP=main.py
 flask run
 ```
-Note the localhost port number. You will need this information to interact with your bot.
 
-To interact with your bot:
-- Start the emulator, connect to your bot by using the localhost port number from the previous step. 
-- Type "hello" in the emulator, and the bot will echo back "You said "hello"" to your message.
+- Start the Bot Framework Emulator, connect to your bot by using `http://127.0.0.1/api/messages`. 
+- Type **Hello** in the emulator, and the bot will echo back **You said "Hello"** to your message.
