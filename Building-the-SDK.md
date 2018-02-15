@@ -23,7 +23,7 @@ C:\botbuilder-python\libraries\botbuilder-schema>python setup.py install
 ```
 
 ### Run the unit tests
-Run the following commands to instal the Unit Tests requirements. Make sure to change to the repo's root folder:
+Run the following commands to install the Unit Tests requirements. Make sure to change to the repo's root folder:
 ```bash
 C:\botbuilder-python>pip install -r libraries\botframework-connector\tests\requirements.txt
 ```
