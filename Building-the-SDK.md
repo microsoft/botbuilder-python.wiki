@@ -6,6 +6,12 @@ To build the SDK:
 
 [Click here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating virtual environments in python. 
 
+Install wheel: 
+
+```bash
+pip install wheel
+```
+
 Ensure [setuptools](https://pypi.python.org/pypi/setuptools) and [wheel](https://pypi.python.org/pypi/wheel) are up to date by running the following command:
 
 ```bash
