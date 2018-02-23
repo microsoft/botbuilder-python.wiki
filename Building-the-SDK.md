@@ -2,9 +2,7 @@ To build the SDK:
 - Install [Git](https://git-scm.com/downloads)
 - Install [Python 3.6.4](https://www.python.org/downloads/)
 
-> **Note**: Before installing the SDK and Unit Tests requirements, it is recommended to install a [Virtual Environments](http://docs.python-guide.org/en/latest/dev/virtualenvs/) manager to keep your system clean. 
-
-[Click here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating virtual environments in python. 
+Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating virtual environments in python. 
 
 Install wheel: 
 
