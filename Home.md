@@ -95,5 +95,5 @@ python main.py
 In your local terminal you should see the message 'Started http server on localhost:9000'
 
 - Start the Bot Framework Emulator, connect to your bot by using `http://localhost:9000/api/messages`. 
-- The bot says 'Hello and welcome to the echo bot!'.
+- The bot says 'Hello and welcome to the echo bot!' to welcome you.
 - Type **Hello** in the emulator, and the bot will echo back **You said "Hello"**.
