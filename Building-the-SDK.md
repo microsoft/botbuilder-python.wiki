@@ -49,9 +49,11 @@ cd ..\botbuilder\
 python .\setup.py bdist_wheel
 pip install .\dist\microsoft_botbuilder-4.0.0a0-py3-none-any.whl
 ```
+Verify that the dependencies were installed by running the command '**pip list**' in your terminal, which will display the dependencies installed to your virtual environment. 
+
 ### Running the Echo bot sample
 
-
+Check out the [home page](https://github.com/Microsoft/botbuilder-python/wiki) for the source code to run the echo-bot! 
 
 ### Unit Tests
 Use the `run-tests.cmd` script to install the Unit Tests requirements and run them.
