@@ -46,7 +46,7 @@ Verify that the dependencies were installed by running the command '**pip list**
 Check out the [home page](https://github.com/Microsoft/botbuilder-python/wiki) for the source code to run the echo-bot! 
 
 ### Unit Tests
-Use the `run-tests.cmd` script to install the Unit Tests requirements and run them.
+Run the `run-tests.cmd` script from the `botbuilder-python` directory. This installs the Unit Tests requirements and runs them.
 
 This script executes the following commands:
 ```bash
