@@ -4,32 +4,18 @@ To build the SDK:
 
 > **Note**: Before installing the SDK and Unit Tests requirements, it is recommended to install a [Virtual Environments](http://docs.python-guide.org/en/latest/dev/virtualenvs/) manager to keep your system clean. 
 
+[Click here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating virtual environments in python. 
+
+Ensure [setuptools](https://pypi.python.org/pypi/setuptools) and [wheel](https://pypi.python.org/pypi/wheel) are up to date by running the following command:
+
+```bash
+python -m pip install --upgrade pip setuptools wheel
+```
+
 Clone a copy of the repo:
 ```bash
 git clone https://github.com/Microsoft/botbuilder-python.git
 ```
-
-Python 3 includes [Pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) - the python package manager by default. To install [virtualenv]() , run the command:
-```bash
-pip install virtualenv 
-```
-To create a virtual environment for the project, create a new folder, cd into it the folder, and create the virtual environment, using the 'virtualenv' command, followed by the name of the new environment:
-```bash
-cd venv
-virtualenv py-bot-env
-```
-This will create a new folder where the dependencies for the virtual environment will be stored. To activate the virtual environment, run the command 'scripts\activate' in the folder as follows:
-
-```bash
-cd py-bot-env
-scripts\activate
-```
-
-After the environment is activated, install [wheel](https://pypi.python.org/pypi/wheel)
-```bash
-pip install wheel
-```
-
 Change to the SDK's directory:
 ```bash
 cd botbuilder-python
