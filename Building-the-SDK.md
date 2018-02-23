@@ -13,10 +13,16 @@ Python 3 includes [Pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) - t
 ```bash
 pip install virtualenv 
 ```
-To create a virtual environment for the project, create a new folder, cd into it the folder, and activate the virtual environment:
+To create a virtual environment for the project, create a new folder, cd into it the folder, and create the virtual environment, using the 'virtualenv' command, followed by the name of the new environment:
+```bash
+cd venv
+virtualenv py-bot-env
+```
+This will create a new folder where the dependencies for the virtual environment will be stored. To activate the virtual environment, run the command 'scripts\activate' in the folder as follows:
+
 ```bash
 cd py-bot-env
-virtualenv py-bot-en
+scripts\activate
 ```
 
 After the environment is activated, install [wheel](https://pypi.python.org/pypi/wheel)
