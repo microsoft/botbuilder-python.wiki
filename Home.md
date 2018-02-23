@@ -81,7 +81,7 @@ class BotRequestHandler(http.server.BaseHTTPRequestHandler):
 
 try:
     SERVER = http.server.HTTPServer(('localhost', 9000), BotRequestHandler)
-    print('Started http server')
+    print('Started http server on localhost:9000')
     SERVER.serve_forever()
 except KeyboardInterrupt:
     print('^C received, shutting down server')
