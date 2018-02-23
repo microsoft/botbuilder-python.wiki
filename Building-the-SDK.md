@@ -13,14 +13,12 @@ Python 3 includes [Pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) - t
 ```bash
 pip install virtualenv 
 ```
-To create a virtual environment for the project, create a new folder, cd into it:
+To create a virtual environment for the project, create a new folder, cd into it the folder, and activate the virtual environment:
 ```bash
 cd py-bot-env
-```
-Next, to activate the virtual environment:
-```bash
 virtualenv py-bot-en
 ```
+
 After the environment is activated, install [wheel](https://pypi.python.org/pypi/wheel)
 ```bash
 pip install wheel
@@ -45,6 +43,9 @@ cd ..\botbuilder\
 python .\setup.py bdist_wheel
 pip install .\dist\microsoft_botbuilder-4.0.0a0-py3-none-any.whl
 ```
+### Running the Echo bot sample
+
+
 
 ### Unit Tests
 Use the `run-tests.cmd` script to install the Unit Tests requirements and run them.
