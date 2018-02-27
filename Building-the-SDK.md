@@ -2,9 +2,26 @@ To build the SDK:
 - Install [Git](https://git-scm.com/downloads)
 - Install [Python 3.6.4](https://www.python.org/downloads/)
 
-Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating virtual environments in python. 
+Python “Virtual Environments” allow Python packages to be installed in an isolated location for a particular application, rather than being installed globally, as such it is common practice to use them. Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating and activating virtual environments in python. 
 
-Install wheel: 
+Clone a copy of the repo:
+```bash
+git clone https://github.com/Microsoft/botbuilder-python.git
+```
+Change to the SDK's directory:
+```bash
+cd botbuilder-python
+```
+
+Use the `build-all.cmd` script to install the packages for local development. Using the -e option on the pip install tells pip to create virtual links between the package source code directories, this makes it significantly easier to debug and test changes you are making.
+
+This script executes the following commands:
+```bash
+pip install -e .\libraries\botbuilder-schema
+pip install -e .\libraries\botframework-connector
+pip install -e .\libraries\botbuilder-core
+```
+You can alternatively build the wheel packages. In your Virtual Environment install wheel: 
 
 ```bash
 pip install wheel
@@ -16,24 +33,7 @@ Ensure [setuptools](https://pypi.python.org/pypi/setuptools) and [wheel](https:/
 python -m pip install --upgrade pip setuptools wheel
 ```
 
-Clone a copy of the repo:
-```bash
-git clone https://github.com/Microsoft/botbuilder-python.git
-```
-Change to the SDK's directory:
-```bash
-cd botbuilder-python
-```
-
-Use the `build-all.cmd` script to install the packages for local development.
-
-This script executes the following commands:
-```bash
-pip install -e .\libraries\botbuilder-schema
-pip install -e .\libraries\botframework-connector
-pip install -e .\libraries\botbuilder-core
-```
-You can alternatively build the wheel packages. Verify that the dependencies were installed by running the command '**pip list**' in your terminal, which will display the dependencies installed to your virtual environment.
+Verify that the dependencies were installed by running the command '**pip list**' in your terminal, which will display the dependencies installed to your virtual environment.
 
 ### Running the Echo bot sample
 
