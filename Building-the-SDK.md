@@ -2,7 +2,7 @@ To build the SDK:
 - Install [Git](https://git-scm.com/downloads)
 - Install [Python 3.6.4](https://www.python.org/downloads/)
 
-Python “Virtual Environments” allow Python packages to be installed in an isolated location for a particular application, rather than being installed globally, as such it is common practice to use them. Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating and activating virtual environments in python. 
+Python “Virtual Environments” allow Python packages to be installed in an isolated location for a particular application, rather than being installed globally, as such it is common practice to use them. Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating _and activating_ Virtual Environments in Python. 
 
 Clone a copy of the repo:
 ```bash
@@ -21,7 +21,8 @@ pip install -e .\libraries\botbuilder-schema
 pip install -e .\libraries\botframework-connector
 pip install -e .\libraries\botbuilder-core
 ```
-You can alternatively build the wheel packages. In your Virtual Environment install wheel: 
+
+You can alternatively build the wheel packages. You may decide to do this inside your Virtual Environment, though in this particular case it is often fine to do this globally.
 
 ```bash
 pip install wheel
@@ -31,6 +32,18 @@ Ensure [setuptools](https://pypi.python.org/pypi/setuptools) and [wheel](https:/
 
 ```bash
 python -m pip install --upgrade pip setuptools wheel
+```
+
+Now inside your Virtual Environment you can create the wheel files and publish them. Inside each library directory you should execute:
+
+```bash
+python setup.py bdist_wheel
+```
+
+This will create the wheel file in a sub-directory called dist. You can install the wheel as follows (here using a particular version of the botbuilder-core package as an example):
+
+```bash
+pip install dist\botbuilder_core-4.0.0a0-py3-none-any.whl
 ```
 
 Verify that the dependencies were installed by running the command '**pip list**' in your terminal, which will display the dependencies installed to your virtual environment.
