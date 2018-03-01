@@ -15,17 +15,17 @@ In the main.py file, import the following standard modules:
 import http.server
 import json
 import asyncio
-from microsoft.botbuilder.schema import (Activity, ActivityTypes, ChannelAccount)
-from microsoft.botbuilder import BotFrameworkAdapter
+from botbuilder.schema import (Activity, ActivityTypes, ChannelAccount)
+from botbuilder.core import BotFrameworkAdapter
 ```
 
 And the following SDK modules:
 
 ```python
-from microsoft.botbuilder.schema import (Activity, ActivityTypes, ChannelAccount)
-from microsoft.botframework.connector import ConnectorClient
-from microsoft.botframework.connector.auth import (MicrosoftAppCredentials,
-                                                   JwtTokenValidation, SimpleCredentialProvider)
+from botbuilder.schema import (Activity, ActivityTypes, ChannelAccount)
+from botframework.connector import ConnectorClient
+from botframework.connector.auth import (MicrosoftAppCredentials,
+                                         JwtTokenValidation, SimpleCredentialProvider)
 ```
 
 Next, add the following code to create the bot using the ConnectorClient:
