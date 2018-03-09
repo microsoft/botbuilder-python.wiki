@@ -17,9 +17,9 @@ Use the `build-all.cmd` script to install the packages for local development. Us
 
 This script executes the following commands:
 ```bash
-pip install -e .\libraries\botbuilder-schema
-pip install -e .\libraries\botframework-connector
-pip install -e .\libraries\botbuilder-core
+pip install botframework-connector
+pip install botbuilder-core
+pip install botbuilder-schema
 ```
 
 You can alternatively build the wheel packages. You may decide to do this inside your Virtual Environment, though in this particular case it is often fine to do this globally.
@@ -70,3 +70,8 @@ rootdir: C:\projects\botbuilder-python, inifile:
 plugins: cov-2.5.1
 ...
 ```
+
+### Resources
+[botframework-connector](https://pypi.org/project/botframework-connector/)
+[botbuilder-core](https://pypi.org/project/botbuilder-core/)
+[botbuilder-schema](https://pypi.org/project/botbuilder-schema/)
