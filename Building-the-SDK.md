@@ -31,18 +31,6 @@ Ensure [setuptools](https://pypi.python.org/pypi/setuptools) and [wheel](https:/
 python -m pip install --upgrade pip setuptools wheel
 ```
 
-Now inside your Virtual Environment you can create the wheel files and publish them. Inside each library directory you should execute:
-
-```bash
-python setup.py bdist_wheel
-```
-
-This will create the wheel file in a sub-directory called dist. You can install the wheel as follows (here using a particular version of the botbuilder-core package as an example):
-
-```bash
-pip install dist\botbuilder_core-4.0.0a0-py3-none-any.whl
-```
-
 Verify that the dependencies were installed by running the command '**pip list**' in your terminal, which will display the dependencies installed to your virtual environment.
 
 ### Running the Echo bot sample
