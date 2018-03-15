@@ -32,7 +32,7 @@ Legend of annotations:
 - :runner: Finalize specs for Intent & Entity format, (:triangular_flag_on_post:) Analytics 
 - :runner: Support for Invoke activity
 - :runner: Finalize state
-- Async-await for Python SDK
+- :runner: Async-await for Python SDK
 - :runner: TIMEX (C# and JS SDK)
 
 ## February 2018 (M1: Public GitHub repos)
