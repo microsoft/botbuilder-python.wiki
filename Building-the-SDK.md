@@ -13,25 +13,12 @@ Change to the SDK's directory:
 cd botbuilder-python
 ```
 
-You will need to install the following 3 packages:
+You will need the following 3 packages installed in your environment:
 - [botframework-connector](https://pypi.org/project/botframework-connector/)
 - [botbuilder-core](https://pypi.org/project/botbuilder-core/)
 - [botbuilder-schema](https://pypi.org/project/botbuilder-schema/)
 
-```bash
-pip install botframework-connector
-pip install botbuilder-core
-pip install botbuilder-schema
-```
-Alternatively, you can also use the `build-all.cmd` script included in the project which will install the same python modules noted above.
-
-Ensure [setuptools](https://pypi.python.org/pypi/setuptools) and [wheel](https://pypi.python.org/pypi/wheel) are up to date by running the following command:
-
-```bash
-python -m pip install --upgrade pip setuptools wheel
-```
-
-Verify that the dependencies were installed by running the command '**pip list**' in your terminal, which will display the dependencies installed to your virtual environment.
+To use a local copy of the SDK you can link to these packages with the pip -e option. (The home folder contains a windows script `build-all.cmd`.)
 
 ### Running the Echo bot sample
 
