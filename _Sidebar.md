@@ -3,6 +3,7 @@
 ## Bot Builder Python
 - [Home](Home)
 - [Building the SDK](building-the-sdk)
+- [Extension Directory](Extension-Directory)
 
 ### Bot Building Basics
 - [Overview](Overview)
