@@ -5,9 +5,6 @@
 - [Building the SDK](building-the-sdk)
 - [Extension Directory](Extension-Directory)
 
-### Bot Building Basics
-- [Overview](Overview)
-
 ### News
 - [Roadmap](Roadmap)
 - [Releases](https://github.com/Microsoft/botbuilder-python/releases)
