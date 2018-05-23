@@ -31,12 +31,14 @@ pip install -e ./libraries/botbuilder-core
 Check out the [home page](https://github.com/Microsoft/botbuilder-python/wiki) for the source code to run the echo-bot! 
 
 ### Unit Tests
-Run the `run-tests.cmd` script from the `botbuilder-python` directory. This installs the Unit Tests requirements and runs them.
-
-This script executes the following commands:
+First execute the following command from the root level of the repo:
 ```bash
 pip install -r .\libraries\botframework-connector\tests\requirements.txt
+```
 
+Then enter run pytest by simply typing it into your CLI:
+
+```bash
 pytest
 ```
 
