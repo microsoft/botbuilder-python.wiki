@@ -18,7 +18,13 @@ You will need the following 3 packages installed in your environment:
 - [botbuilder-core](https://pypi.org/project/botbuilder-core/)
 - [botbuilder-schema](https://pypi.org/project/botbuilder-schema/)
 
-To use a local copy of the SDK you can link to these packages with the pip -e option. (The home folder contains a windows script `build-all.cmd`.)
+To use a local copy of the SDK you can link to these packages with the pip -e option. 
+
+```bash
+pip install -e ./libraries/botframework-connector
+pip install -e ./libraries/botbuilder-schema
+pip install -e ./libraries/botbuilder-core
+```
 
 ### Running the Echo bot sample
 
