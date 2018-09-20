@@ -10,31 +10,33 @@ Legend of annotations:
 | :muscle: | stretch goal |
 | :triangular_flag_on_post: | postponed |
 
-## September 2018 (Stable release) 
-- :runner: Final docs, samples and UA content
-- :runner: Stabilization, bug fixes
+## December 2018 (4.2.x) 
+- Bring Python to parity with C# and JavaSctipt )
+- Regression tests across Python
+- Date time lib for Python
+- State management in Python
+- Regression tests across Python
+- Date time lib for Python
+- LUIS and QnA recognizer for Python
+- Middleware infrastructure for Pyhon
+- Prompts and dialog stack in Python
+- 'core' samples available for Python
+- Final docs, samples and UA content
 
 ## August 2018
-- :triangular_flag_on_post: Regression tests across Java/ Python
-- :triangular_flag_on_post: Date time lib for Python/ Java
-- :triangular_flag_on_post: 'core' samples available for Python/ Java
 - [x] Stabilization, bug fixes
 
 ## July 2018
-- :triangular_flag_on_post: Lift and shift of v3 to v4 (JS)
-- [x] close gaps between C#, JS, :triangular_flag_on_post: Python, :triangular_flag_on_post: Java
+- [x] close gaps between C#, JS, :triangular_flag_on_post: Python, :triangular_flag_on_post: Python
 - [x] Proactive messaging cleanup
-- :triangular_flag_on_post: State management in Python/ Java
-- :triangular_flag_on_post: LUIS and QnA recognizer for Python
 - [x] Prompts and dialog cleanup, DCRs
-- :triangular_flag_on_post: Prompts and dialog stack in Python/ Java
 
 ## June 2018 
 - [x] State management revamp
 - [x] Code cleanup
-- [x] OAuth for Java
+- [x] OAuth for Python
 - [x] Perf improvements
-- :triangular_flag_on_post: Middleware infrastructure for Java
+- :triangular_flag_on_post: Middleware infrastructure for Python
 
 ## May 2018 (M5: broad public preview)
 - [x] Unit test framework, tests for core functionality
