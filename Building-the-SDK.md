@@ -1,9 +1,14 @@
-To build the SDK:
-- Install [Git](https://git-scm.com/downloads)
-- Install [Python 3.6.4](https://www.python.org/downloads/)
+
+# Build and Run Bot Builder SDK
+If you want to understand how the Bot Builder SDK works or want to debug an issue, you'll want to get the source, build it, and use it locally with a bot project.
+
+## Prerequisites
+- [Git](https://git-scm.com/downloads)
+- [Python 3.6.4](https://www.python.org/downloads/)
 
 Python “Virtual Environments” allow Python packages to be installed in an isolated location for a particular application, rather than being installed globally, as such it is common practice to use them. Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating _and activating_ Virtual Environments in Python. 
 
+## Clone
 Clone a copy of the repo:
 ```bash
 git clone https://github.com/Microsoft/botbuilder-python.git
