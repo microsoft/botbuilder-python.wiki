@@ -1,5 +1,5 @@
 
-# contributing to Bot Builder
+# Contributing to Bot Builder
 There are many ways to contribute to the Bot Builder SDK V4 project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
 ## Contributing code
