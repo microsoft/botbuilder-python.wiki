@@ -8,16 +8,16 @@ Before you contribute to Bot Builder, make sure you read the [Contributer Licens
 To contribute code you will need to [build the sdk](Building-the-SDK)
 
 ### Work Branches
-Even if you have push rights on the Microsoft/BotBuilder-dotnet repository, you should work of a personal fork and create feature branches as needed. This keeps the main repository clean and your personal workflow cruft out of sight.
+Even if you have push rights on the Microsoft/BotBuilder-python repository, you should work of a personal fork and create feature branches as needed. This keeps the main repository clean and your personal workflow cruft out of sight.
 
 ### Submitting a Pull Request (PR)
 Before you submit your Pull Request (PR) consider the following guidelines:
 
-1. Search [GitHub](https://github.com/Microsoft/botbuilder-js/pulls) for an open or closed PR
+1. Search [GitHub](https://github.com/Microsoft/botbuilder-python/pulls) for an open or closed PR
   that relates to your submission. You don't want to duplicate effort.
 1. Please agree to our [Contributor License Agreement (CLA)](#https://cla.microsoft.com) before sending PRs.
   We cannot accept code without this.
-1. Fork the Microsoft/botbuilder-js repo.
+1. Fork the Microsoft/botbuilder-python repo.
 1. Make your changes in a new git branch:
 
      ```shell
@@ -31,7 +31,7 @@ Before you submit your Pull Request (PR) consider the following guidelines:
      pip install black
      black libraries
      ```
-1. Make sure the linter passes
+1. Make sure the linter don't throw any errors
      ```shell
      pip install pylint
      pylint --rcfile=.pylintrc libraries
@@ -49,7 +49,7 @@ Before you submit your Pull Request (PR) consider the following guidelines:
     git push origin my-fix-branch
     ```
 
-1. In GitHub, send a pull request to `botbuilder-js:master`.
+1. In GitHub, send a pull request to `botbuilder-python:master`.
 * If we suggest changes then:
   * Make the required updates.
   * Re-run the full test suites to ensure tests are still passing.
