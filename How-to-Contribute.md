@@ -26,12 +26,12 @@ Before you submit your Pull Request (PR) consider the following guidelines:
 
 1. Create your patch, **including appropriate test cases**.
 1. Run the full test suite by running `pytest`.
-1. Make sure you follow the Black code format by 
+1. Make sure you follow the Black code format by:
      ```shell
      pip install black
      black libraries
      ```
-1. Make sure the linter don't throw any errors
+1. Make sure the linter don't throw any errors.
      ```shell
      pip install pylint
      pylint --rcfile=.pylintrc libraries
