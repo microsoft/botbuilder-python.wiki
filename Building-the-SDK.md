@@ -26,9 +26,14 @@ You will need the following 3 packages installed in your environment:
 To use a local copy of the SDK you can link to these packages with the pip -e option. 
 
 ```bash
-pip install -e ./libraries/botframework-connector
 pip install -e ./libraries/botbuilder-schema
+pip install -e ./libraries/botframework-connector
 pip install -e ./libraries/botbuilder-core
+pip install -e ./libraries/botbuilder-ai
+pip install -e ./libraries/botbuilder-applicationinsights
+pip install -e ./libraries/botbuilder-dialogs
+pip install -e ./libraries/botbuilder-azure
+pip install -e ./libraries/botbuilder-testing
 ```
 
 ### Running the Echo bot sample
@@ -38,7 +43,8 @@ Check out the [home page](https://github.com/Microsoft/botbuilder-python/wiki) f
 ### Unit Tests
 First execute the following command from the root level of the repo:
 ```bash
-pip install -r .\libraries\botframework-connector\tests\requirements.txt
+pip install -r ./libraries/botframework-connector/tests/requirements.txt
+pip install -r ./libraries/botbuilder-core/tests/requirements.txt
 ```
 
 Then enter run pytest by simply typing it into your CLI:
