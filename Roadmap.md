@@ -10,6 +10,10 @@ Legend of annotations:
 | :muscle: | stretch goal |
 | :triangular_flag_on_post: | postponed |
 
+## December 2019 (4.7.0)
+- Python SDK GA
+- Python Teams support GA
+
 ## December 2018 (4.2.x) 
 - Bring Python to parity with C# and JavaSctipt )
 - Regression tests across Python
