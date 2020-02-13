@@ -31,8 +31,10 @@ pip install -e ./libraries/botframework-connector
 pip install -e ./libraries/botbuilder-core
 pip install -e ./libraries/botbuilder-ai
 pip install -e ./libraries/botbuilder-applicationinsights
+pip install -e ./libraries/botbuilder-integration-applicationinsights-aiohttp
 pip install -e ./libraries/botbuilder-dialogs
 pip install -e ./libraries/botbuilder-azure
+pip install -e ./libraries/botbuilder-adapters-slack
 pip install -e ./libraries/botbuilder-testing
 ```
 
