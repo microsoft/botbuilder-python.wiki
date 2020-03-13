@@ -59,7 +59,7 @@ pytest
 This is the expected output:
 ```bash
 ============================= test session starts =============================
-platform win32 -- Python 3.6.4, pytest-3.4.0, py-1.5.2, pluggy-0.6.0
+platform win32 -- Python 3.8.2, pytest-3.4.0, py-1.5.2, pluggy-0.6.0
 rootdir: C:\projects\botbuilder-python, inifile:
 plugins: cov-2.5.1
 ...
