@@ -4,7 +4,7 @@ If you want to understand how the Bot Builder SDK works or want to debug an issu
 
 ## Prerequisites
 - [Git](https://git-scm.com/downloads)
-- [Python 3.6.4](https://www.python.org/downloads/)
+- [Python 3.8.2](https://www.python.org/downloads/)
 
 Python “Virtual Environments” allow Python packages to be installed in an isolated location for a particular application, rather than being installed globally, as such it is common practice to use them. Click [here](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) to learn more about creating _and activating_ Virtual Environments in Python. 
 
@@ -29,6 +29,7 @@ To use a local copy of the SDK you can link to these packages with the pip -e op
 pip install -e ./libraries/botbuilder-schema
 pip install -e ./libraries/botframework-connector
 pip install -e ./libraries/botbuilder-core
+pip install -e ./libraries/botbuilder-integration-aiohttp
 pip install -e ./libraries/botbuilder-ai
 pip install -e ./libraries/botbuilder-applicationinsights
 pip install -e ./libraries/botbuilder-integration-applicationinsights-aiohttp
