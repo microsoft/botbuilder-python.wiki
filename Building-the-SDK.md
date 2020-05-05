@@ -48,6 +48,7 @@ First execute the following command from the root level of the repo:
 ```bash
 pip install -r ./libraries/botframework-connector/tests/requirements.txt
 pip install -r ./libraries/botbuilder-core/tests/requirements.txt
+pip install -r ./libraries/botbuilder-ai/tests/requirements.txt
 ```
 
 Then enter run pytest by simply typing it into your CLI:
